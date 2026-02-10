@@ -1,0 +1,38 @@
+# Project Documentation (exclude from repo)
+PRD.md
+ROADMAP.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config (may contain sensitive data)
+# config/users.yaml
+# config/app.yaml
+
+# Java compiled files (for mock services)
+java-services/*.class

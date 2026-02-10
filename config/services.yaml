@@ -1,0 +1,19 @@
+# Service Registry — ISCD
+# Define all Java services that ISCD is allowed to monitor and stop.
+# Only services listed here will appear on the dashboard.
+#
+# Format:
+#   - name: <display-name>
+#     port: <port-number>
+
+services:
+  - name: user-service
+    port: 9001
+  - name: order-service
+    port: 9002
+  - name: payment-service
+    port: 9003
+  - name: notification-service
+    port: 9004
+  - name: inventory-service
+    port: 9005

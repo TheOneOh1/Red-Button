@@ -1,0 +1,11 @@
+# User Credentials — ISCD
+# Passwords MUST be bcrypt-hashed. Use the hash utility to generate:
+#   python scripts/hash_password.py <password>
+#
+# Default user: admin / admin (CHANGE THIS before deployment!)
+
+users:
+  - username: admin
+    password_hash: "$2b$12$LJ3m4ys3Lk0TSwMBCBBfLeNYBBBdOrQhMCyyng3e9MQUMpGSrmsDy"
+  - username: devops
+    password_hash: "$2b$12$LJ3m4ys3Lk0TSwMBCBBfLeNYBBBdOrQhMCyyng3e9MQUMpGSrmsDy"

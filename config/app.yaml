@@ -1,0 +1,23 @@
+# Application Settings — ISCD
+
+app:
+  # Host to bind to (use 0.0.0.0 for all interfaces, or specific internal IP)
+  host: "0.0.0.0"
+  # Port for the dashboard
+  port: 8080
+  # Session timeout in minutes
+  session_timeout_minutes: 60
+  # Secret key for signing session cookies (CHANGE THIS!)
+  secret_key: "change-me-to-a-random-secret-key"
+
+service_management:
+  # Seconds to wait after SIGTERM before sending SIGKILL
+  kill_timeout_seconds: 10
+
+logging:
+  # Directory for log files (relative to project root)
+  log_dir: "logs"
+  # Audit log filename
+  audit_log: "audit.log"
+  # Application log filename
+  app_log: "app.log"
